@@ -113,7 +113,7 @@ export default function VideoReviewPage({ onAnalyze }) {
           </select>
 
           <label htmlFor="focus">Coaching focus</label>
-          <textarea id="focus" rows={4} value={focus}
+          <textarea id="focus" rows={4} cols={20} value={focus}
             onChange={(e) => setFocus(e.target.value)}
             placeholder="What should the coach look for?" />
 
